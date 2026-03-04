@@ -1,0 +1,47 @@
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# Airflow runtime artifacts
+logs/
+config/airflow.cfg
+airflow-webserver.pid
+airflow-scheduler.pid
+
+# Git-sync runtime data (generated)
+git-sync/
+
+# DAGs are sourced from a dedicated repository via git-sync
+dags/*
+!dags/.gitkeep
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE/Editor and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

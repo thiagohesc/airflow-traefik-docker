@@ -1,0 +1,69 @@
+# ======================================================
+# Airflow Providers (oficiais)
+# ======================================================
+apache-airflow-providers-amazon
+apache-airflow-providers-postgres
+apache-airflow-providers-mysql
+apache-airflow-providers-http
+apache-airflow-providers-common-sql
+apache-airflow-providers-keycloak
+
+# ======================================================
+# Celery / Broker
+# ======================================================
+celery>=5.3,<6
+redis>=5
+
+# ======================================================
+# Bancos de dados / Conectividade
+# ======================================================
+psycopg2-binary
+mysqlclient
+redshift-connector
+
+# ======================================================
+# Cloud / S3 / Filesystems
+# ======================================================
+boto3
+s3fs
+fsspec
+
+# ======================================================
+# HTTP / Resiliência / APIs
+# ======================================================
+requests
+tenacity
+orjson
+
+# ======================================================
+# Data Engineering / Analytics
+# ======================================================
+pandas
+numpy
+pyarrow
+polars
+
+# ======================================================
+# Configuração / Validação
+# ======================================================
+pydantic
+pyyaml
+
+# ======================================================
+# Utilidades
+# ======================================================
+unidecode
+openpyxl
+colorlog
+cryptography
+
+# ======================================================
+# Observabilidade / Alertas
+# ======================================================
+structlog
+slack-sdk
+
+# ======================================================
+# Relatórios
+# ======================================================
+reportlab
